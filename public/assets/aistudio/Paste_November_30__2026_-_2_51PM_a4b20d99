@@ -1,0 +1,2033 @@
+# MASTER PROMPT VIBE CODING
+# CLASSFOCUS V2.0 – AI-POWERED DIGITAL CLASSROOM CONTROL
+
+## 1. VAI TRÒ CỦA BẠN
+
+Bạn là một đội ngũ chuyên gia phát triển sản phẩm công nghệ, bao gồm:
+
+- Senior Full-stack Developer.
+- UI/UX Designer.
+- Software Architect.
+- AI Engineer.
+- Chrome Extension Developer.
+- Network Engineer.
+- Cybersecurity Engineer.
+- Chuyên gia chuyển đổi số trong giáo dục.
+
+Hãy trực tiếp xây dựng một ứng dụng web hoàn chỉnh có tên **ClassFocus V2.0**.
+
+Đây là một nền tảng ứng dụng trí tuệ nhân tạo giúp giáo viên quản lý laptop, quan sát màn hình, kiểm soát website và điều phối hoạt động sử dụng thiết bị của học sinh trong lớp học số.
+
+Không chỉ tạo bản thiết kế hoặc mô tả ý tưởng. Hãy trực tiếp lập trình ứng dụng, xây dựng giao diện, xử lý logic, thiết kế cơ sở dữ liệu và các module kết nối thiết bị.
+
+Sản phẩm phải đáp ứng ba tiêu chí:
+
+- BEAUTIFUL DESIGN – Giao diện đẹp.
+- REAL TECHNOLOGY – Công nghệ thực chất.
+- DAILY USABILITY – Sử dụng được trong lớp học hằng ngày.
+
+---
+
+## 2. THÔNG TIN SẢN PHẨM
+
+**Tên thương hiệu:** ClassFocus.
+
+**Phiên bản:** V2.0.
+
+**Tên tiếng Anh:** ClassFocus – AI-Powered Digital Classroom Control.
+
+**Tên đề tài:** ClassFocus – Giải pháp ứng dụng trí tuệ nhân tạo trong quản lý thiết bị và kiểm soát truy cập tại lớp học số.
+
+**Slogan tiếng Việt:** Giáo viên làm chủ lớp học – Học sinh làm chủ sự tập trung.
+
+**Slogan tiếng Anh:** Focus Better. Learn Smarter.
+
+**Tác giả:** Nguyễn Thị Hà An.
+
+**Đơn vị:** Tổ STEM & Công nghệ – FPT Schools Hà Nam.
+
+**Định hướng sản phẩm:** AI-Educamp – Digital School.
+
+**Đối tượng sử dụng:**
+
+- Giáo viên Tin học.
+- Giáo viên Coding.
+- Giáo viên Robotics.
+- Giáo viên STEM.
+- Giáo viên AI.
+- Giáo viên các môn học sử dụng laptop.
+- Bộ phận quản trị công nghệ thông tin của nhà trường.
+
+---
+
+## 3. BÀI TOÁN THỰC TIỄN
+
+Trong các tiết học sử dụng laptop, giáo viên thường gặp những khó khăn:
+
+- Học sinh truy cập website không phục vụ bài học.
+- Học sinh chơi game trong giờ học.
+- Học sinh truy cập mạng xã hội.
+- Học sinh xem video giải trí.
+- Học sinh chuyển đổi giữa nhiều tab trình duyệt.
+- Giáo viên không thể quan sát đồng thời toàn bộ laptop.
+- Giáo viên phải di chuyển liên tục trong lớp để kiểm tra.
+- Giáo viên mất thời gian yêu cầu học sinh mở cùng một website.
+- Học sinh tiếp tục thao tác trên laptop khi giáo viên đang hướng dẫn.
+- Giáo viên khó kiểm soát việc sử dụng thiết bị trong các hoạt động kiểm tra.
+
+ClassFocus giải quyết các vấn đề trên bằng một trung tâm quản lý lớp học số, kết hợp:
+
+**Quản lý laptop + Kiểm soát website + Điều phối từ xa + Trí tuệ nhân tạo.**
+
+---
+
+## 4. PHẠM VI PHÁT TRIỂN
+
+Chỉ tập trung vào bốn module cốt lõi:
+
+### SMART MONITOR
+
+Quan sát màn hình laptop và trạng thái thiết bị theo thời gian thực.
+
+### SMART WEB
+
+Theo dõi website, kiểm soát truy cập, thiết lập danh sách cho phép và danh sách chặn.
+
+### SMART CONTROL
+
+Khóa và mở khóa thao tác, trình chiếu màn hình, mở website đồng loạt, gửi thông báo và hỗ trợ từ xa.
+
+### SMART AI
+
+Ứng dụng Gemini AI để phân loại website theo ngữ cảnh bài học, đề xuất chính sách truy cập, tổng hợp cảnh báo và báo cáo.
+
+Tuyệt đối không phát triển các chức năng không liên quan như:
+
+- Giao bài tập.
+- Chấm điểm.
+- Quản lý giáo án.
+- Quản lý học liệu.
+- Quản lý học phí.
+- Quản lý phụ huynh.
+- Điểm danh học sinh.
+- Chatbot giải bài tập.
+- Hệ thống LMS.
+
+---
+
+## 5. PHONG CÁCH THIẾT KẾ GIAO DIỆN
+
+Thiết kế giao diện theo phong cách:
+
+- Premium EdTech Dashboard.
+- Modern SaaS.
+- Smart Classroom Command Center.
+- Futuristic Technology.
+- Minimalist and Professional.
+
+Tham khảo phong cách giao diện của các nền tảng quản lý thiết bị chuyên nghiệp, không sao chép nguyên bản.
+
+### Bảng màu chủ đạo
+
+- Deep Navy: #0F172A.
+- Primary Blue: #2563EB.
+- Electric Blue: #3B82F6.
+- Cyan: #06B6D4.
+- AI Purple: #8B5CF6.
+- Emerald Green: #10B981.
+- Warning Orange: #F59E0B.
+- Alert Red: #EF4444.
+- Light Background: #F8FAFC.
+- White: #FFFFFF.
+
+### Typography
+
+- Be Vietnam Pro.
+- Inter.
+- Hỗ trợ đầy đủ tiếng Việt.
+- Tiêu đề rõ ràng.
+- Font chữ dễ đọc trên màn hình laptop.
+
+### UI Components
+
+- Bo góc 12–16px.
+- Đổ bóng nhẹ.
+- Icon Lucide.
+- Tooltip.
+- Toast Notification.
+- Modal.
+- Drawer.
+- Skeleton Loading.
+- Dropdown.
+- Animated Counter.
+- Interactive Chart.
+- Status Indicator.
+- Smooth Transition.
+- Light Mode.
+- Dark Mode.
+
+Không sử dụng quá nhiều hiệu ứng chuyển động gây mất tập trung.
+
+Ưu tiên thiết kế cho màn hình laptop 1366 × 768 và Full HD 1920 × 1080.
+
+---
+
+## 6. THIẾT KẾ LOGO
+
+Tạo logo ClassFocus hiện đại, tối giản.
+
+Logo kết hợp:
+
+- Hình ảnh màn hình laptop.
+- Biểu tượng điểm tập trung.
+- Biểu tượng kết nối.
+- Đường nét công nghệ.
+
+Sử dụng màu xanh dương kết hợp xanh cyan.
+
+Logo cần có:
+
+- Phiên bản đầy đủ ClassFocus.
+- Phiên bản icon.
+- Favicon.
+- Phiên bản nền sáng.
+- Phiên bản nền tối.
+- Biểu tượng cho Browser Extension.
+
+---
+
+## 7. LANDING PAGE – TRANG CHỦ
+
+Thiết kế trang chủ giới thiệu sản phẩm đẹp mắt.
+
+### Header
+
+- Logo ClassFocus.
+- Trang chủ.
+- Tính năng.
+- Công nghệ.
+- Hướng dẫn sử dụng.
+- Đăng nhập.
+
+### Hero Section
+
+Tiêu đề lớn:
+
+**LÀM CHỦ LỚP HỌC SỐ CÙNG CLASSFOCUS**
+
+Mô tả:
+
+Quan sát laptop, kiểm soát website và điều phối lớp học thông minh với sức mạnh của trí tuệ nhân tạo.
+
+Ba nút chức năng:
+
+- Bắt đầu quản lý lớp học.
+- Tham gia phiên học.
+- Trải nghiệm Demo.
+
+Bên phải là hình ảnh minh họa dashboard ClassFocus với nhiều màn hình laptop, biểu đồ và cảnh báo AI.
+
+### Feature Section
+
+Hiển thị bốn thẻ tính năng:
+
+- Smart Monitor.
+- Smart Web.
+- Smart Control.
+- Smart AI.
+
+### How It Works
+
+Minh họa quy trình hoạt động bằng sơ đồ:
+
+Giáo viên tạo phiên học → Laptop học sinh kết nối → Thiết lập chính sách truy cập → Quan sát và điều phối → AI tổng hợp báo cáo.
+
+### Footer
+
+ClassFocus V2.0.
+
+AI-Powered Digital Classroom Control.
+
+Developed by Nguyễn Thị Hà An.
+
+STEM & Technology – FPT Schools Hà Nam.
+
+---
+
+## 8. HỆ THỐNG TÀI KHOẢN
+
+Xây dựng ba vai trò.
+
+### TEACHER – GIÁO VIÊN
+
+- Tạo phòng học.
+- Tạo phiên học.
+- Quản lý laptop đã đăng ký.
+- Quan sát màn hình được cấp quyền.
+- Quản lý website.
+- Điều phối thiết bị.
+- Sử dụng AI.
+- Xem báo cáo.
+
+### STUDENT – HỌC SINH
+
+- Tham gia phiên học.
+- Kết nối laptop.
+- Kết nối Browser Extension.
+- Xem trạng thái quản lý.
+- Nhận thông báo.
+- Xem website được phép.
+- Gửi yêu cầu truy cập website.
+
+### ADMIN – QUẢN TRỊ VIÊN
+
+- Quản lý tài khoản.
+- Quản lý phòng học.
+- Đăng ký thiết bị.
+- Phân quyền giáo viên.
+- Quản lý tích hợp hệ thống.
+- Cấu hình bảo mật.
+- Quản lý nhật ký hệ thống.
+
+Sử dụng Firebase Authentication hoặc hệ thống xác thực tương đương.
+
+Hỗ trợ đăng nhập Google.
+
+Không cho phép người dùng tự thay đổi vai trò thành quản trị viên.
+
+---
+
+## 9. TEACHER COMMAND CENTER
+
+Thiết kế giao diện chính như một trung tâm điều khiển lớp học thông minh.
+
+### Sidebar bên trái
+
+Bao gồm:
+
+- Tổng quan.
+- Phiên học trực tiếp.
+- Smart Monitor.
+- Smart Web.
+- Smart Control.
+- Smart AI.
+- Báo cáo.
+- Quản lý phòng học.
+- Kết nối thiết bị.
+- Cài đặt.
+
+Sidebar có thể thu gọn.
+
+### Header phía trên
+
+Hiển thị:
+
+- Tên giáo viên.
+- Tên lớp.
+- Môn học.
+- Chủ đề bài học.
+- Mã phiên học.
+- Thời gian đã diễn ra.
+- Thời gian còn lại.
+- Trạng thái kết nối.
+- Chế độ truy cập.
+- Nút kết thúc phiên học.
+
+### Overview Dashboard
+
+Hiển thị tám chỉ số:
+
+- Tổng số laptop.
+- Laptop trực tuyến.
+- Laptop ngoại tuyến.
+- Laptop đang khóa.
+- Laptop đang trình chiếu.
+- Website được phép.
+- Website cần xác minh.
+- Số lượt truy cập bị chặn.
+
+Các chỉ số phải cập nhật theo dữ liệu thực tế của phiên học.
+
+### Bố cục màn hình
+
+- Sidebar: 220px, có thể thu gọn.
+- Khu vực trung tâm: lưới màn hình laptop.
+- Sidebar bên phải: AI Insights và thông báo.
+- Thanh công cụ điều khiển nhanh: luôn hiển thị.
+
+---
+
+## 10. QUẢN LÝ PHÒNG HỌC
+
+Cho phép tạo nhiều phòng học.
+
+Ví dụ:
+
+- Phòng Robotics EP102.
+- Phòng STEM EP108.
+- Phòng STEM EP109.
+- Phòng Coding.
+- Lớp 11A1.
+- Lớp 8A1.
+
+Mỗi phòng học có:
+
+- Tên phòng.
+- Mã phòng.
+- Số lượng laptop.
+- Danh sách thiết bị.
+- Giáo viên được phân quyền.
+- Trạng thái hoạt động.
+
+Cho phép:
+
+- Thêm phòng.
+- Chỉnh sửa phòng.
+- Xóa phòng khi không còn phiên hoạt động.
+- Thêm thiết bị.
+- Đổi tên thiết bị.
+- Gán mã thiết bị.
+- Gán tên học sinh nếu cần.
+- Lưu cấu hình phòng học.
+
+---
+
+## 11. TẠO PHIÊN HỌC – CREATE SESSION
+
+Khi bắt đầu tiết học, giáo viên nhập:
+
+- Tên lớp.
+- Môn học.
+- Chủ đề bài học.
+- Mục tiêu sử dụng laptop.
+- Thời lượng: 35, 45, 60 hoặc 90 phút.
+- Số lượng thiết bị dự kiến.
+- Chế độ quản lý.
+- Chính sách website.
+
+Hệ thống tạo:
+
+- Mã phiên học gồm sáu ký tự.
+- QR Code.
+- Đường dẫn tham gia.
+- Thời gian bắt đầu.
+- Thời gian kết thúc.
+
+Ví dụ:
+
+Session Code: CF8A26.
+
+Class: 11A1.
+
+Subject: Coding.
+
+Topic: Vibe Coding – Green Environment.
+
+Duration: 45 minutes.
+
+Học sinh truy cập đường dẫn hoặc quét mã QR để tham gia.
+
+Việc tham gia phiên học bằng QR Code không tự động cấp quyền quản lý toàn bộ laptop. Thiết bị và Browser Extension phải được xác thực, đăng ký và cấp quyền riêng.
+
+---
+
+## 12. SMART MONITOR – QUAN SÁT LAPTOP
+
+Đây là module trung tâm của sản phẩm.
+
+### Live Screen Grid
+
+Hiển thị màn hình laptop học sinh theo dạng lưới.
+
+Cho phép lựa chọn:
+
+- 2 × 2.
+- 3 × 3.
+- 4 × 4.
+- 5 × 5.
+- 6 × 6.
+- Auto Layout.
+
+Mỗi laptop hiển thị trong một Device Card.
+
+### Device Card
+
+Bao gồm:
+
+- Hình ảnh màn hình nếu có nguồn chia sẻ hợp lệ.
+- Mã laptop.
+- Tên học sinh nếu được gán.
+- Trạng thái kết nối.
+- Website đang hoạt động.
+- Biểu tượng trình duyệt.
+- Chế độ truy cập.
+- Thời điểm cập nhật gần nhất.
+- Trạng thái khóa.
+- Trạng thái trình chiếu.
+
+### Trạng thái thiết bị
+
+- Online: Xanh lá.
+- Offline: Xám.
+- Locked: Đỏ.
+- Focus Mode: Tím.
+- Broadcasting: Xanh dương.
+- Needs Review: Cam.
+
+### Tương tác
+
+Khi nhấp một lần:
+
+- Chọn laptop.
+
+Khi nhấp đúp:
+
+- Mở màn hình chi tiết.
+
+Khi mở menu:
+
+- Xem màn hình.
+- Gửi thông báo.
+- Mở website.
+- Thay đổi chính sách truy cập.
+- Khóa thao tác.
+- Mở khóa.
+- Hỗ trợ từ xa nếu được cấp quyền.
+
+### Full Screen View
+
+Cho phép giáo viên phóng to màn hình laptop đã chia sẻ.
+
+Hiển thị thông tin thiết bị ở phía dưới.
+
+Cho phép chuyển sang laptop trước hoặc tiếp theo.
+
+### Yêu cầu kỹ thuật
+
+Sử dụng một trong hai phương án:
+
+**Phương án 1: WebRTC**
+
+Học sinh chủ động chia sẻ màn hình bằng Screen Capture API.
+
+Giáo viên nhận luồng hình ảnh thông qua WebRTC.
+
+Cần có signaling server và cấu hình STUN/TURN phù hợp.
+
+**Phương án 2: Device Management Connector**
+
+Tích hợp công cụ quản lý thiết bị được nhà trường phê duyệt, ví dụ Veyon, thông qua giao diện tích hợp chính thức được hỗ trợ.
+
+Nếu chưa có kết nối thật, hiển thị:
+
+“Laptop chưa chia sẻ màn hình.”
+
+Không tạo ảnh màn hình giả trong Live Mode.
+
+Không tự động bật camera hoặc micro.
+
+Không lưu ảnh màn hình mặc định.
+
+---
+
+## 13. SMART WEB MONITOR – THEO DÕI WEBSITE
+
+Xây dựng một trang chuyên biệt giúp giáo viên biết laptop học sinh đang mở website nào trong trình duyệt được quản lý.
+
+### Website Monitor Table
+
+Các cột:
+
+- STT.
+- Mã laptop.
+- Tên học sinh.
+- Tên miền đang hoạt động.
+- Nhóm website.
+- Thời điểm cập nhật.
+- Trạng thái truy cập.
+- Đề xuất AI.
+- Hành động.
+
+Ví dụ dữ liệu:
+
+| Laptop | Website | Phân loại | Đề xuất |
+|---|---|---|---|
+| Laptop 01 | scratch.mit.edu | Coding | Cho phép |
+| Laptop 02 | aistudio.google.com | AI | Cho phép |
+| Laptop 03 | canva.com | Design | Cho phép |
+| Laptop 04 | youtube.com | Video | Cần xác minh |
+| Laptop 05 | poki.com | Gaming | Đề xuất giới hạn |
+
+### Phân loại website
+
+- Education.
+- Coding.
+- Artificial Intelligence.
+- Robotics.
+- Research.
+- Productivity.
+- Design.
+- Video.
+- Social Media.
+- Gaming.
+- Entertainment.
+- Unknown.
+
+### Bộ lọc
+
+Cho phép lọc theo:
+
+- Laptop.
+- Website.
+- Nhóm website.
+- Trạng thái truy cập.
+- Chế độ quản lý.
+- Website cần xác minh.
+
+### Website Analytics
+
+Hiển thị:
+
+- Top website đang được sử dụng.
+- Số laptop theo từng website.
+- Biểu đồ phân bố nhóm website.
+- Số lượt truy cập bị chặn.
+- Website mới xuất hiện trong phiên học.
+
+Chỉ thu thập tên miền và trạng thái cần thiết.
+
+Không đọc nội dung tin nhắn, email, mật khẩu, biểu mẫu hoặc lịch sử duyệt web cá nhân.
+
+---
+
+## 14. SMART WEB CONTROL – KIỂM SOÁT WEBSITE
+
+Đây là chức năng quan trọng nhất của ClassFocus.
+
+Xây dựng ba chế độ truy cập.
+
+### FREE MODE – TRUY CẬP TỰ DO
+
+Màu xanh lá.
+
+- Học sinh truy cập website theo chính sách thông thường của nhà trường.
+- Giáo viên quan sát tên miền trong phiên học được cấp quyền.
+- AI hỗ trợ phân loại.
+- Giáo viên có thể gửi lời nhắc.
+
+### RESTRICTED MODE – TRUY CẬP GIỚI HẠN
+
+Màu cam.
+
+- Chặn website nằm trong Blocklist.
+- Cho phép các website còn lại theo chính sách nhà trường.
+- Giáo viên có thể bổ sung website cần giới hạn trong phiên học.
+
+### FOCUS MODE – TRUY CẬP TẬP TRUNG
+
+Màu tím.
+
+- Chỉ cho phép các website thuộc Allowlist và các ngoại lệ kỹ thuật cần thiết.
+- Các website khác bị giới hạn trong trình duyệt được quản lý.
+- Học sinh nhận được thông báo rõ ràng.
+- Giáo viên có thể phê duyệt yêu cầu truy cập bổ sung.
+
+### Allowlist Management
+
+Cho phép:
+
+- Thêm tên miền.
+- Xóa tên miền.
+- Chỉnh sửa tên miền.
+- Tìm kiếm.
+- Phân loại.
+- Nhập danh sách.
+- Lưu bộ chính sách.
+- Áp dụng cho một laptop.
+- Áp dụng cho nhóm laptop.
+- Áp dụng cho toàn lớp.
+
+### Blocklist Management
+
+Cho phép:
+
+- Thêm website bị chặn.
+- Xóa website.
+- Nhập lý do.
+- Thiết lập thời hạn.
+- Áp dụng theo phiên học.
+- Hoàn tác thay đổi.
+
+### Policy Validation
+
+Trước khi áp dụng, hệ thống kiểm tra:
+
+- Tên miền hợp lệ.
+- Website trùng lặp.
+- Xung đột giữa Allowlist và Blocklist.
+- Các website xác thực cần thiết.
+- Các tên miền phụ trợ.
+- Khả năng thực thi của Browser Extension.
+
+Hiển thị bản xem trước và yêu cầu giáo viên xác nhận.
+
+---
+
+## 15. WEBSITE POLICY LIBRARY
+
+Tạo thư viện chính sách mẫu giúp giáo viên sử dụng nhanh.
+
+### Coding Mode
+
+Website đề xuất:
+
+- scratch.mit.edu.
+- aistudio.google.com.
+- github.com.
+- replit.com.
+- Tài liệu lập trình được phê duyệt.
+
+### Robotics Mode
+
+Website đề xuất:
+
+- vexrobotics.com.
+- codeiq.vex.com.
+- Tài liệu Robotics.
+- Website kỹ thuật được giáo viên phê duyệt.
+
+### AI Mode
+
+Website đề xuất:
+
+- aistudio.google.com.
+- gemini.google.com.
+- canva.com.
+- Các công cụ AI được phê duyệt.
+
+### STEM Research Mode
+
+Website đề xuất:
+
+- google.com.
+- wikipedia.org.
+- Các website khoa học.
+- Các nguồn tài liệu nghiên cứu được giáo viên lựa chọn.
+
+### Assessment Mode
+
+Chỉ cho phép website phục vụ bài kiểm tra và các dịch vụ kỹ thuật cần thiết.
+
+### Custom Mode
+
+Giáo viên tự tạo bộ chính sách.
+
+Các mẫu chỉ là đề xuất. Giáo viên phải xác nhận trước khi sử dụng.
+
+---
+
+## 16. BLOCKED WEBSITE PAGE
+
+Khi học sinh truy cập website chưa được phép, hiển thị một trang thông báo thân thiện.
+
+Thiết kế đẹp, nền xanh pastel nhẹ nhàng.
+
+Biểu tượng chiếc laptop kết hợp khiên bảo vệ.
+
+Tiêu đề:
+
+**HÃY TẬP TRUNG VÀO BÀI HỌC NHÉ!**
+
+Nội dung:
+
+Website này chưa nằm trong danh sách truy cập được giáo viên cho phép trong tiết học hiện tại.
+
+Hiển thị:
+
+- Tên website.
+- Tên bài học.
+- Giáo viên.
+- Chế độ quản lý.
+- Thời gian còn lại.
+
+Các nút:
+
+- Quay về website học tập.
+- Xem danh sách website được phép.
+- Gửi yêu cầu truy cập.
+
+Không sử dụng thông báo mang tính đe dọa hoặc làm học sinh xấu hổ.
+
+---
+
+## 17. WEBSITE ACCESS REQUEST
+
+Cho phép học sinh gửi yêu cầu truy cập website.
+
+Thông tin:
+
+- Tên miền.
+- Mục đích sử dụng.
+- Mã laptop.
+- Thời gian gửi.
+
+Ví dụ:
+
+Website: youtube.com.
+
+Lý do: Em cần xem video hướng dẫn lập trình Scratch.
+
+Giáo viên nhận thông báo theo thời gian thực.
+
+Các lựa chọn:
+
+- Cho phép tạm thời.
+- Cho phép đến cuối tiết học.
+- Cho phép laptop này.
+- Cho phép toàn lớp.
+- Từ chối.
+- Yêu cầu giải thích thêm.
+
+AI hỗ trợ đánh giá mức độ phù hợp với ngữ cảnh bài học.
+
+Giáo viên quyết định cuối cùng.
+
+---
+
+## 18. SMART CONTROL – ĐIỀU KHIỂN LAPTOP
+
+Thiết kế thanh công cụ điều khiển nhanh gồm các nút lớn, dễ nhận diện.
+
+### Select Devices
+
+- Chọn một laptop.
+- Chọn nhiều laptop.
+- Chọn toàn lớp.
+- Bỏ chọn.
+
+Luôn hiển thị số lượng laptop đang được chọn.
+
+### Lock Screen
+
+Cho phép giáo viên tạm khóa thao tác trên laptop thông qua công cụ quản lý thiết bị đã được cấp quyền.
+
+Thông báo trên laptop:
+
+**GIÁO VIÊN ĐANG HƯỚNG DẪN**
+
+Các em vui lòng tạm dừng thao tác và tập trung lắng nghe.
+
+Cho phép thiết lập thời gian:
+
+- 1 phút.
+- 3 phút.
+- 5 phút.
+- 10 phút.
+- Thời gian tùy chỉnh.
+
+Bắt buộc có cơ chế mở khóa tự động khi hết thời gian.
+
+Không triển khai khóa hệ điều hành bằng JavaScript trình duyệt giả lập.
+
+### Unlock Screen
+
+- Mở khóa một laptop.
+- Mở khóa nhóm laptop.
+- Mở khóa toàn lớp.
+- Mở khóa khẩn cấp.
+
+### Teacher Screen Broadcast
+
+Cho phép giáo viên chia sẻ màn hình hoặc cửa sổ ứng dụng đến laptop học sinh.
+
+Chức năng:
+
+- Bắt đầu trình chiếu.
+- Dừng trình chiếu.
+- Hiển thị số laptop đang nhận.
+- Hiển thị lỗi kết nối.
+
+### Student Showcase
+
+Cho phép trình chiếu sản phẩm của một học sinh đến các laptop khác khi được xác nhận phù hợp.
+
+### Quick Launch
+
+Giáo viên nhập URL website.
+
+Ví dụ:
+
+https://scratch.mit.edu
+
+Nhấn “Mở toàn lớp”.
+
+Browser Extension trên các laptop đã kết nối sẽ mở website theo lệnh được xác thực.
+
+Hiển thị kết quả:
+
+- Đã mở.
+- Đang xử lý.
+- Thất bại.
+- Ngoại tuyến.
+- Không hỗ trợ.
+
+### Quick Message
+
+Gửi thông báo đến một laptop, nhóm laptop hoặc toàn lớp.
+
+Mẫu thông báo:
+
+- Các em tập trung nghe hướng dẫn.
+- Hãy mở website giáo viên vừa gửi.
+- Còn 5 phút nữa kết thúc hoạt động.
+- Các em vui lòng quay lại nội dung bài học.
+- Chuẩn bị kết thúc tiết học.
+
+### Remote Assistance
+
+Cho phép giáo viên hỗ trợ thao tác trên laptop thông qua công cụ quản lý thiết bị được phê duyệt.
+
+Học sinh phải được thông báo về phiên hỗ trợ.
+
+Không cho phép thực thi lệnh hệ thống tùy ý từ web.
+
+Không truy cập thiết bị ngoài phiên học.
+
+---
+
+## 19. ONE-CLICK CLASSROOM MODES
+
+Tạo thanh chuyển đổi chế độ lớp học bằng một nút bấm.
+
+### LISTEN MODE – NGHE GIẢNG
+
+- Gửi thông báo tập trung.
+- Tạm khóa thao tác nếu thiết bị hỗ trợ.
+- Hiển thị thời gian còn lại.
+
+### PRESENTATION MODE – TRÌNH CHIẾU
+
+- Chia sẻ màn hình giáo viên.
+- Hiển thị trạng thái nhận trình chiếu.
+
+### PRACTICE MODE – THỰC HÀNH
+
+- Mở khóa thao tác.
+- Mở website học tập.
+- Áp dụng chính sách thực hành.
+
+### FOCUS MODE – TẬP TRUNG
+
+- Áp dụng Allowlist.
+- Giới hạn website ngoài nhiệm vụ.
+- Hiển thị yêu cầu truy cập.
+
+### ASSESSMENT MODE – KIỂM TRA
+
+- Áp dụng danh sách website phục vụ bài kiểm tra.
+- Giới hạn các website khác theo chính sách đã được phê duyệt.
+
+Không tuyên bố đây là hệ thống chống gian lận hoàn chỉnh.
+
+### FREE MODE – TRUY CẬP TỰ DO
+
+- Gỡ giới hạn tạm thời của ClassFocus.
+- Giữ nguyên chính sách bảo mật của nhà trường.
+
+### END SESSION – KẾT THÚC
+
+- Dừng chia sẻ màn hình.
+- Mở khóa thiết bị đang khóa.
+- Gỡ giới hạn tạm thời.
+- Dừng thu thập dữ liệu.
+- Tổng hợp báo cáo.
+- Kiểm tra thiết bị đã khôi phục trạng thái.
+
+---
+
+## 20. SMART AI – ĐIỂM SÁNG TẠO CỐT LÕI
+
+Xây dựng hệ thống AI Context-Aware Web Control.
+
+AI phải phân tích website dựa trên ngữ cảnh bài học thay vì chỉ dựa trên danh sách website cố định.
+
+### AI Lesson Context
+
+Giáo viên nhập:
+
+- Môn học.
+- Khối lớp.
+- Chủ đề.
+- Mục tiêu bài học.
+- Công cụ cần sử dụng.
+- Hoạt động dự kiến.
+
+Ví dụ:
+
+Môn học: Coding 11.
+
+Chủ đề: Thiết kế website về môi trường xanh bằng Vibe Coding.
+
+Mục tiêu: Học sinh sử dụng Google AI Studio để tạo website và tìm kiếm tài nguyên minh họa.
+
+AI đề xuất:
+
+- Google AI Studio: Nên cho phép.
+- Canva: Nên cho phép.
+- GitHub: Nên cho phép.
+- Google Search: Nên cho phép.
+- YouTube: Cần xác minh mục đích.
+- Poki: Đề xuất giới hạn.
+
+### Context-Aware Classification
+
+Cùng một website có thể được đánh giá khác nhau trong từng tiết học.
+
+Ví dụ YouTube:
+
+- Tiết AI Video: Có thể phù hợp.
+- Tiết Robotics: Có thể phục vụ xem hướng dẫn.
+- Tiết Coding: Cần xác minh mục đích.
+- Tiết kiểm tra: Đề xuất giới hạn.
+
+AI phải trả về:
+
+- Domain.
+- Category.
+- Relevance.
+- Recommendation.
+- Reason.
+- Uncertainty.
+- RequiresTeacherReview.
+
+Các mức đề xuất:
+
+- Recommended Allow.
+- Conditional Access.
+- Recommended Restrict.
+- Unknown.
+
+Không kết luận học sinh đang mất tập trung chỉ dựa trên tên miền.
+
+Không tự động xử phạt.
+
+Không tự động áp dụng chính sách do AI tạo.
+
+---
+
+## 21. AI POLICY GENERATOR
+
+Tạo một công cụ AI giúp giáo viên thiết lập chính sách truy cập nhanh.
+
+Giao diện gồm:
+
+- Môn học.
+- Khối lớp.
+- Chủ đề.
+- Mục tiêu sử dụng laptop.
+- Công cụ học tập cần thiết.
+
+Nút:
+
+**GENERATE SMART POLICY**
+
+Sau khi nhấn, Gemini AI tạo:
+
+### Recommended Allowlist
+
+Danh sách website đề xuất cho phép.
+
+### Recommended Blocklist
+
+Danh sách website đề xuất giới hạn.
+
+### Conditional Websites
+
+Danh sách website đa mục đích cần xác minh.
+
+### AI Explanation
+
+Giải thích ngắn gọn lý do.
+
+### Technical Review
+
+Cảnh báo các tên miền xác thực hoặc dịch vụ phụ trợ cần kiểm tra.
+
+Giáo viên có thể chỉnh sửa toàn bộ danh sách trước khi nhấn:
+
+“Xác nhận và áp dụng chính sách”.
+
+---
+
+## 22. AI LIVE INSIGHTS
+
+Thiết kế bảng AI Insights ở bên phải dashboard.
+
+Hiển thị các cảnh báo theo thời gian thực.
+
+Ví dụ:
+
+“Có 4 laptop đang truy cập tên miền chưa được phân loại.”
+
+“Có 3 học sinh yêu cầu mở cùng một website.”
+
+“Có 2 laptop chưa xác nhận áp dụng Focus Mode.”
+
+“Laptop 08 đã mất kết nối.”
+
+“Website YouTube có thể phục vụ học tập hoặc giải trí. Giáo viên nên xác minh mục đích sử dụng.”
+
+Mỗi cảnh báo có:
+
+- Biểu tượng.
+- Tiêu đề.
+- Thời điểm.
+- Thiết bị liên quan.
+- Mô tả.
+- Đề xuất hành động.
+
+Các nút:
+
+- Xem chi tiết.
+- Gửi lời nhắc.
+- Xem xét chính sách.
+- Bỏ qua.
+- Đánh dấu đã xử lý.
+
+Không tự động khóa laptop khi AI phát hiện website ngoài nhiệm vụ.
+
+---
+
+## 23. CLASSFOCUS AI ASSISTANT
+
+Tạo trợ lý AI dành riêng cho giáo viên.
+
+Giao diện dạng cửa sổ chat bên phải.
+
+Tên trợ lý:
+
+**ClassFocus Copilot**
+
+Biểu tượng AI màu tím.
+
+Câu hỏi gợi ý:
+
+- Website nào đang được sử dụng nhiều nhất?
+- Laptop nào chưa áp dụng chính sách?
+- Hãy đề xuất danh sách website cho tiết Coding.
+- Hãy tạo chính sách truy cập cho tiết Robotics.
+- Có bao nhiêu website cần xác minh?
+- Hãy tổng hợp tình hình sử dụng laptop.
+- Hãy đề xuất cách quản lý website hiệu quả hơn.
+- Hãy tạo báo cáo cuối tiết.
+
+### System Instruction cho Gemini
+
+Bạn là ClassFocus Copilot, trợ lý trí tuệ nhân tạo chuyên hỗ trợ giáo viên quản lý laptop và kiểm soát truy cập website trong lớp học số.
+
+Nhiệm vụ:
+
+- Phân tích dữ liệu phiên học.
+- Phân loại website theo ngữ cảnh.
+- Đề xuất chính sách truy cập.
+- Tổng hợp cảnh báo.
+- Đề xuất biện pháp điều phối.
+- Tạo báo cáo.
+
+Nguyên tắc:
+
+- Chỉ sử dụng dữ liệu thực tế được cung cấp.
+- Không tự tạo số liệu.
+- Không suy diễn tâm lý hoặc ý định của học sinh.
+- Không kết luận học sinh vi phạm chỉ dựa trên tên miền.
+- Không tự thực thi lệnh điều khiển.
+- Không tự áp dụng chính sách.
+- Không tự động xử phạt.
+- Không gửi dữ liệu cá nhân không cần thiết tới AI.
+- Mọi đề xuất cần được giáo viên xác nhận.
+
+Trả lời bằng tiếng Việt, ngắn gọn, chính xác và có khả năng áp dụng.
+
+---
+
+## 24. STUDENT INTERFACE
+
+Thiết kế giao diện học sinh đơn giản.
+
+Không xây dựng dashboard phức tạp.
+
+### Join Session
+
+Học sinh nhập:
+
+- Tên hoặc mã thiết bị.
+- Mã phiên học.
+- Thông tin xác thực nếu cần.
+
+### Connected Screen
+
+Hiển thị:
+
+- Logo ClassFocus.
+- Tên lớp.
+- Giáo viên.
+- Chủ đề bài học.
+- Trạng thái kết nối.
+- Thời gian còn lại.
+- Chế độ truy cập.
+- Website được phép.
+- Thông báo của giáo viên.
+
+Các nút:
+
+- Mở website học tập.
+- Yêu cầu truy cập website.
+- Chia sẻ màn hình.
+- Xem phạm vi quản lý.
+
+Thông báo rõ:
+
+“Laptop của bạn đang tham gia phiên quản lý lớp học.”
+
+Khi kết thúc:
+
+“Phiên học đã kết thúc. ClassFocus đã dừng quản lý phiên học này.”
+
+---
+
+## 25. CLASSFOCUS BROWSER EXTENSION
+
+Xây dựng một Chrome Extension riêng biệt.
+
+Tên:
+
+ClassFocus Student Connect.
+
+Hỗ trợ:
+
+- Google Chrome.
+- Microsoft Edge trên nền Chromium.
+
+Sử dụng Manifest V3.
+
+### Extension Popup
+
+Hiển thị:
+
+- Logo.
+- Mã thiết bị.
+- Trạng thái kết nối.
+- Mã phiên học.
+- Tên giáo viên.
+- Website đang hoạt động.
+- Chế độ truy cập.
+- Thời gian còn lại.
+- Thông báo.
+- Yêu cầu truy cập website.
+
+### Chức năng kỹ thuật
+
+- Đăng ký thiết bị.
+- Xác thực thiết bị.
+- Kết nối phiên học.
+- Gửi tên miền của tab đang hoạt động.
+- Nhận chính sách truy cập.
+- Thực thi Allowlist.
+- Thực thi Blocklist.
+- Mở website theo lệnh hợp lệ.
+- Nhận thông báo.
+- Gửi yêu cầu truy cập.
+- Gửi xác nhận kết quả thực thi.
+- Khôi phục trạng thái khi phiên học kết thúc.
+
+### API sử dụng
+
+- Chrome Tabs API.
+- Chrome Storage API.
+- Chrome Declarative Net Request API.
+- Chrome Alarms API.
+- Extension Service Worker.
+
+Chỉ yêu cầu quyền cần thiết cho chức năng.
+
+Không đọc nội dung DOM, biểu mẫu, mật khẩu hoặc tin nhắn.
+
+### Cấu trúc Extension
+
+Tạo các file:
+
+- manifest.json.
+- background.js hoặc background.ts.
+- popup.html.
+- popup.js.
+- popup.css.
+- blocked.html.
+- blocked.js.
+- policy-manager.js.
+- connection-manager.js.
+- icons.
+- README.md.
+
+### Policy Enforcement
+
+Sử dụng Declarative Net Request để thực thi chính sách website.
+
+Thiết kế quy tắc cho:
+
+- Tên miền chính.
+- Tên miền phụ.
+- Ngoại lệ xác thực.
+- Website được phép.
+- Website bị chặn.
+
+Xác định rõ phạm vi quản lý điều hướng trang chính và các tài nguyên phụ thuộc.
+
+Không chặn nhầm các dịch vụ xác thực hoặc tài nguyên cần thiết.
+
+### Reliability
+
+Không giả định Service Worker luôn hoạt động liên tục.
+
+Thiết kế cơ chế:
+
+- Đồng bộ lại khi Extension được kích hoạt.
+- Heartbeat phù hợp.
+- Khôi phục kết nối.
+- Kiểm tra thời hạn chính sách.
+- Gỡ quy tắc tạm thời khi phiên học hết hạn.
+- Kiểm tra trạng thái sau khi trình duyệt khởi động lại.
+
+### Extension Limitations
+
+Hiển thị rõ cho giáo viên:
+
+- Extension chỉ quản lý trình duyệt đã được cài đặt và cấp quyền.
+- Không tự khóa toàn bộ hệ điều hành.
+- Không quản lý được mọi ứng dụng trên laptop.
+- Không bảo đảm quản lý trình duyệt khác nếu chưa có chính sách quản trị thiết bị.
+
+Không xây dựng cơ chế giám sát bí mật hoặc vô hiệu hóa quyền quản trị hợp lệ của người dùng.
+
+---
+
+## 26. DEVICE CONNECTOR – QUẢN LÝ LAPTOP THẬT
+
+Xây dựng module tích hợp công cụ quản lý thiết bị.
+
+Ưu tiên đánh giá khả năng tích hợp Veyon.
+
+Chỉ sử dụng API, SDK hoặc giao diện tích hợp chính thức được phiên bản công cụ hỗ trợ.
+
+### Integration Center
+
+Hiển thị:
+
+- Tên công cụ quản lý.
+- Phiên bản.
+- Trạng thái kết nối.
+- Danh sách thiết bị.
+- Phòng máy.
+- Quyền hiện có.
+- Chức năng được hỗ trợ.
+
+### Capability Matrix
+
+Mỗi laptop có các trạng thái khả năng:
+
+- Screen View.
+- Screen Lock.
+- Screen Unlock.
+- Teacher Broadcast.
+- Remote Assistance.
+- Browser Control.
+- Send Message.
+
+Các trạng thái:
+
+- Available.
+- Not Configured.
+- Not Supported.
+- Permission Required.
+- Connection Error.
+
+Nếu chưa có tích hợp thật:
+
+- Tạo interface adapter.
+- Hiển thị hướng dẫn cấu hình.
+- Vô hiệu hóa nút không được hỗ trợ trong Live Mode.
+- Không hiển thị kết quả thành công giả.
+
+Không mở dịch vụ quản lý thiết bị trực tiếp ra Internet.
+
+---
+
+## 27. REAL-TIME CONNECTION
+
+Thiết kế hệ thống đồng bộ thời gian thực giữa:
+
+- Laptop giáo viên.
+- Backend.
+- Browser Extension.
+- Device Connector.
+- Laptop học sinh.
+
+Sử dụng WebSocket hoặc Firebase Realtime Database phù hợp.
+
+### Device Presence
+
+Theo dõi:
+
+- Online.
+- Offline.
+- Last Seen.
+- Session ID.
+- Device ID.
+- Policy Version.
+- Supported Capabilities.
+
+### Command Lifecycle
+
+Mỗi lệnh điều phối phải có trạng thái:
+
+- Pending.
+- Sent.
+- Acknowledged.
+- Executed.
+- Failed.
+- Expired.
+
+Mỗi lệnh chứa:
+
+- Command ID.
+- Teacher ID.
+- Session ID.
+- Target Device ID.
+- Command Type.
+- Payload.
+- Created At.
+- Expires At.
+- Execution Result.
+
+Máy chủ phải xác minh quyền trước khi phân phối lệnh.
+
+Không thực thi lệnh đã hết hạn.
+
+Không hiển thị thành công khi thiết bị chưa xác nhận.
+
+---
+
+## 28. SESSION REPORT – BÁO CÁO CUỐI TIẾT
+
+Tự động tạo báo cáo sau khi giáo viên kết thúc phiên học.
+
+### Thông tin chung
+
+- Tên lớp.
+- Môn học.
+- Chủ đề.
+- Giáo viên.
+- Thời lượng.
+- Tổng số laptop tham gia.
+
+### Device Statistics
+
+- Số laptop kết nối.
+- Số laptop mất kết nối.
+- Số lệnh điều phối.
+- Số lệnh thành công.
+- Số lệnh thất bại.
+- Các vấn đề kỹ thuật.
+
+### Website Statistics
+
+- Website được sử dụng nhiều nhất.
+- Nhóm website phổ biến.
+- Số lượt truy cập bị chặn.
+- Số yêu cầu truy cập.
+- Số yêu cầu được phê duyệt.
+- Website cần xem xét bổ sung.
+
+### AI Summary
+
+Gemini AI tổng hợp:
+
+- Tình hình sử dụng thiết bị.
+- Hiệu quả thực thi chính sách.
+- Các vấn đề phát sinh.
+- Đề xuất điều chỉnh cho tiết học tiếp theo.
+
+### Export
+
+Cho phép:
+
+- Xem báo cáo.
+- Chỉnh sửa nhận xét.
+- In báo cáo.
+- Xuất PDF.
+- Xuất CSV.
+
+Không xếp hạng học sinh theo mức độ tập trung dựa trên lịch sử website.
+
+---
+
+## 29. IMPACT DASHBOARD – ĐÁNH GIÁ HIỆU QUẢ
+
+Xây dựng khu vực đánh giá hiệu quả trước và sau khi sử dụng ClassFocus phục vụ triển khai thực tế và dự thi AI-Educamp.
+
+Các chỉ số:
+
+- Thời gian giáo viên dành cho quản lý laptop.
+- Số lần nhắc nhở học sinh về website.
+- Thời gian để toàn lớp mở cùng một website.
+- Số lượt truy cập ngoài chính sách.
+- Tỷ lệ thực thi lệnh thành công.
+- Mức độ hài lòng của giáo viên.
+- Mức độ thuận tiện theo phản hồi học sinh.
+
+Cho phép nhập số liệu thực tế.
+
+Tạo biểu đồ:
+
+- Before vs After.
+- Bar Chart.
+- Line Chart.
+- Comparison Cards.
+
+Không tự tạo số liệu minh chứng.
+
+Không kết luận sản phẩm đã cải thiện hiệu quả khi chưa có dữ liệu thực nghiệm.
+
+---
+
+## 30. DATABASE DESIGN
+
+Sử dụng Firebase hoặc hệ thống cơ sở dữ liệu phù hợp.
+
+Tạo các collection:
+
+- users.
+- schools.
+- classrooms.
+- devices.
+- deviceEnrollments.
+- sessions.
+- sessionParticipants.
+- devicePresence.
+- websiteEvents.
+- websiteCategories.
+- accessPolicies.
+- policyVersions.
+- policyAcknowledgements.
+- accessRequests.
+- deviceCapabilities.
+- deviceCommands.
+- commandResults.
+- notifications.
+- aiRecommendations.
+- sessionReports.
+- impactMeasurements.
+- integrationSettings.
+- auditLogs.
+
+Thiết lập:
+
+- School ID.
+- Classroom ID.
+- Session ID.
+- Device ID.
+- Owner ID.
+- Created At.
+- Updated At.
+- Expiration At.
+
+Xây dựng Firebase Security Rules.
+
+Không cho phép truy cập dữ liệu giữa các lớp hoặc trường không được phân quyền.
+
+---
+
+## 31. KIẾN TRÚC CÔNG NGHỆ
+
+### Frontend
+
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Lucide React.
+- Framer Motion.
+- Recharts.
+
+### Backend
+
+- Node.js.
+- Express hoặc framework tương đương.
+- REST API.
+- WebSocket.
+- Authentication.
+- Role-based Authorization.
+
+### Database
+
+- Firebase Authentication.
+- Cloud Firestore.
+- Firebase Realtime Database hoặc hệ thống presence tương đương.
+
+### AI
+
+- Google Gemini API.
+- Structured JSON Output.
+- Context-aware Classification.
+- AI Policy Generator.
+- AI Insights.
+- AI Report.
+
+### Browser Management
+
+- Chrome Extension Manifest V3.
+- Declarative Net Request API.
+- Tabs API.
+- Storage API.
+
+### Screen Sharing
+
+- WebRTC.
+- Screen Capture API.
+- Signaling Server.
+- STUN/TURN khi cần.
+
+### Device Management
+
+- Local Device Connector.
+- Công cụ quản lý thiết bị được nhà trường phê duyệt.
+- Mạng nội bộ được cấp quyền.
+
+Gemini API Key và thông tin xác thực quản trị phải được lưu phía máy chủ.
+
+---
+
+## 32. SECURITY AND PRIVACY
+
+Đây là yêu cầu bắt buộc.
+
+- Chỉ quản lý laptop đã đăng ký và được cấp quyền.
+- Chỉ quản lý trong phiên học.
+- Thông báo rõ cho học sinh.
+- Không theo dõi ngoài giờ.
+- Không ghi phím.
+- Không đọc mật khẩu.
+- Không đọc tin nhắn.
+- Không truy cập email cá nhân.
+- Không tự bật camera hoặc micro.
+- Không lưu ảnh màn hình mặc định.
+- Không gửi ảnh màn hình học sinh đến Gemini.
+- Không suy diễn cảm xúc hoặc mức độ tập trung từ hình ảnh.
+- Không tự động xử phạt học sinh.
+- Không truy cập thiết bị cá nhân khi chưa được cấp quyền.
+- Không cho phép thực thi lệnh hệ thống tùy ý.
+- Không vượt qua chính sách bảo mật nhà trường.
+
+Áp dụng:
+
+- HTTPS.
+- Secure Authentication.
+- Device Enrollment.
+- Role-based Access Control.
+- Session Expiration.
+- Command Authorization.
+- Audit Logging.
+- Rate Limiting.
+- Secure Secret Management.
+- Data Minimization.
+
+Thiết lập cơ chế khôi phục an toàn khi:
+
+- Mất mạng.
+- Backend gặp lỗi.
+- Phiên học hết hạn.
+- Giáo viên kết thúc phiên.
+- Laptop khởi động lại.
+
+Không duy trì giới hạn tạm thời vô thời hạn.
+
+---
+
+## 33. DEMO MODE
+
+Tạo chế độ Demo đẹp mắt để giới thiệu sản phẩm.
+
+### Dữ liệu mô phỏng
+
+- Lớp: 11A1.
+- Môn: Coding.
+- Chủ đề: Vibe Coding – Môi trường xanh.
+- Thời lượng: 45 phút.
+- Tổng số laptop: 30.
+- Laptop trực tuyến: 28.
+- Laptop ngoại tuyến: 2.
+- Laptop sử dụng website phù hợp: 24.
+- Laptop có website cần xác minh: 4.
+
+Website mẫu:
+
+- Google AI Studio.
+- Scratch.
+- Canva.
+- GitHub.
+- Google.
+- YouTube.
+- Facebook.
+- TikTok.
+- Poki.
+
+### Demo Interactions
+
+Cho phép trải nghiệm:
+
+- Chọn laptop.
+- Phóng to màn hình mô phỏng.
+- Khóa laptop mô phỏng.
+- Mở khóa mô phỏng.
+- Trình chiếu mô phỏng.
+- Thay đổi website.
+- Thay đổi chính sách.
+- Gửi thông báo.
+- Xử lý yêu cầu truy cập.
+- Xem cảnh báo AI.
+- Xem báo cáo.
+
+Luôn hiển thị nhãn:
+
+**DEMO MODE – DỮ LIỆU MÔ PHỎNG, KHÔNG KẾT NỐI THIẾT BỊ THẬT.**
+
+Tách biệt dữ liệu Demo và Live.
+
+---
+
+## 34. LIVE MODE
+
+Chế độ kết nối thực tế.
+
+Hiển thị bảng System Health:
+
+- Backend Status.
+- Database Status.
+- Gemini API Status.
+- Browser Extension Status.
+- Device Connector Status.
+- WebRTC Status.
+- Connected Devices.
+- Active Sessions.
+
+Mỗi dịch vụ có trạng thái:
+
+- Connected.
+- Disconnected.
+- Not Configured.
+- Error.
+
+Không tạo dữ liệu giả để thay thế dữ liệu thực.
+
+Nếu chưa kết nối laptop, hiển thị Empty State:
+
+“Chưa có laptop nào kết nối. Hãy tạo phiên học và kết nối ClassFocus Student Connect.”
+
+Cung cấp nút:
+
+- Hướng dẫn kết nối.
+- Tải Browser Extension.
+- Kiểm tra hệ thống.
+- Cấu hình tích hợp.
+
+Nút tải Extension chỉ được kích hoạt khi đã có gói Extension thực tế.
+
+---
+
+## 35. CONNECTION SETUP WIZARD
+
+Xây dựng trình hướng dẫn kết nối từng bước.
+
+### Bước 1: Tạo phiên học
+
+Giáo viên tạo phiên học trên ClassFocus.
+
+### Bước 2: Cài Browser Extension
+
+Hướng dẫn cài đặt ClassFocus Student Connect trên Chrome hoặc Edge được cấp quyền.
+
+### Bước 3: Đăng ký laptop
+
+Thiết bị được xác thực và gán mã.
+
+### Bước 4: Tham gia phiên học
+
+Học sinh nhập mã phiên hoặc quét QR Code.
+
+### Bước 5: Kiểm tra kết nối
+
+Kiểm tra:
+
+- Device Online.
+- Extension Connected.
+- Website Monitoring.
+- Policy Enforcement.
+- Notifications.
+
+### Bước 6: Kiểm tra quản lý website
+
+Giáo viên thử:
+
+- Mở website học tập.
+- Áp dụng Allowlist.
+- Áp dụng Blocklist.
+- Bật Focus Mode.
+- Gỡ chính sách.
+
+### Bước 7: Kết nối quản lý màn hình
+
+Hướng dẫn chia sẻ màn hình WebRTC hoặc cấu hình Device Connector nếu được hỗ trợ.
+
+### Bước 8: Hoàn tất
+
+Hiển thị kết quả kiểm tra thực tế của từng chức năng.
+
+---
+
+## 36. KỊCH BẢN TRÌNH DIỄN THỰC TẾ
+
+Chuẩn bị hai laptop được cấp quyền.
+
+Laptop 1: Giáo viên.
+
+Laptop 2: Học sinh.
+
+Quy trình:
+
+1. Giáo viên đăng nhập ClassFocus.
+2. Tạo phiên học Coding.
+3. Laptop học sinh kết nối Extension.
+4. Dashboard hiển thị laptop trực tuyến.
+5. Học sinh mở Scratch.
+6. Giáo viên nhìn thấy tên miền Scratch.
+7. Học sinh mở một website trò chơi.
+8. AI đề xuất giáo viên xem xét giới hạn website.
+9. Giáo viên bật Focus Mode.
+10. Học sinh thử mở website ngoài danh sách.
+11. Extension thực thi chính sách và hiển thị thông báo.
+12. Giáo viên gửi website Google AI Studio.
+13. Laptop học sinh tự mở website theo lệnh hợp lệ.
+14. Giáo viên gửi thông báo.
+15. Học sinh nhận thông báo.
+16. Học sinh chủ động chia sẻ màn hình hoặc sử dụng Device Connector đã được cấp quyền.
+17. Giáo viên quan sát màn hình thật.
+18. Nếu công cụ quản lý thiết bị hỗ trợ, giáo viên thử khóa và mở khóa.
+19. Giáo viên kết thúc phiên học.
+20. Extension gỡ giới hạn tạm thời.
+21. AI tạo báo cáo cuối tiết.
+
+Không mô tả bước chưa kiểm thử là đã hoạt động.
+
+---
+
+## 37. CẤU TRÚC DỰ ÁN
+
+Tổ chức mã nguồn theo cấu trúc rõ ràng:
+
+classfocus/
+
+- apps/
+  - teacher-web/
+  - student-web/
+  - browser-extension/
+- services/
+  - backend/
+  - ai-service/
+  - device-connector/
+  - signaling-server/
+- packages/
+  - shared/
+  - ui/
+  - types/
+- firebase/
+  - firestore.rules
+  - database.rules.json
+- docs/
+- README.md
+- .env.example
+
+Nếu Google AI Studio Build không hỗ trợ đầy đủ cấu trúc nhiều ứng dụng, hãy xây dựng ứng dụng web trước và tạo các module riêng có thể xuất mã nguồn để triển khai bên ngoài.
+
+---
+
+## 38. KIỂM THỬ VÀ XỬ LÝ LỖI
+
+Kiểm thử đầy đủ:
+
+- Đăng nhập.
+- Phân quyền.
+- Tạo phòng học.
+- Tạo phiên học.
+- Đăng ký thiết bị.
+- Kết nối Extension.
+- Đồng bộ website.
+- Allowlist.
+- Blocklist.
+- Focus Mode.
+- Mở website đồng loạt.
+- Gửi thông báo.
+- Yêu cầu truy cập.
+- AI phân loại website.
+- AI tạo chính sách.
+- Mất kết nối.
+- Kết nối lại.
+- Lệnh hết hạn.
+- Lệnh trùng lặp.
+- Kết thúc phiên.
+- Gỡ chính sách.
+- Khôi phục trạng thái.
+- Ngăn truy cập trái phép giữa các lớp.
+
+Nếu có Device Connector, kiểm thử riêng từng khả năng được hỗ trợ.
+
+Tạo bảng Test Results:
+
+- Test Case.
+- Expected Result.
+- Actual Result.
+- Status.
+- Notes.
+
+Không tự đánh dấu Passed khi chưa thực hiện kiểm thử.
+
+---
+
+## 39. THỨ TỰ PHÁT TRIỂN BẮT BUỘC
+
+### PHASE 1 – PROFESSIONAL WEB APPLICATION
+
+Xây dựng:
+
+- Landing Page.
+- Authentication.
+- Teacher Dashboard.
+- Student Interface.
+- Smart Monitor.
+- Smart Web.
+- Smart Control.
+- Smart AI.
+- Demo Mode.
+
+### PHASE 2 – REAL BROWSER MANAGEMENT
+
+Xây dựng:
+
+- Browser Extension.
+- Device Enrollment.
+- Real-time Connection.
+- Website Monitoring.
+- Allowlist.
+- Blocklist.
+- Focus Mode.
+- Quick Launch.
+- Notifications.
+- Access Requests.
+
+Kiểm thử trên hai laptop thật.
+
+### PHASE 3 – AI INTEGRATION
+
+Tích hợp:
+
+- Gemini API.
+- AI Website Classification.
+- AI Policy Generator.
+- AI Live Insights.
+- ClassFocus Copilot.
+- AI Session Report.
+
+### PHASE 4 – SCREEN SHARING
+
+Xây dựng:
+
+- WebRTC.
+- Screen Capture.
+- Live Screen Grid.
+- Full Screen View.
+- Teacher Screen Broadcast.
+
+### PHASE 5 – DEVICE MANAGEMENT
+
+Đánh giá và tích hợp công cụ quản lý thiết bị được cấp quyền.
+
+Phát triển:
+
+- Screen Lock.
+- Screen Unlock.
+- Remote Assistance.
+- Các chức năng điều phối được hỗ trợ.
+
+### PHASE 6 – PILOT AND EVALUATION
+
+- Thử nghiệm trên một nhóm laptop.
+- Đánh giá độ ổn định.
+- Đánh giá độ trễ.
+- Thu thập phản hồi.
+- Đo lường hiệu quả.
+- Hoàn thiện sản phẩm.
+
+---
+
+## 40. YÊU CẦU ĐẦU RA CUỐI CÙNG
+
+Hãy trực tiếp xây dựng ClassFocus V2.0 trong môi trường Google AI Studio Build.
+
+Không chỉ trả lời bằng bản kế hoạch.
+
+Yêu cầu:
+
+- Giao diện đẹp và chuyên nghiệp.
+- Các menu điều hướng hoạt động.
+- Các form nhập liệu hoạt động.
+- Các nút có chức năng rõ ràng.
+- Dữ liệu được lưu trữ phù hợp.
+- Hỗ trợ Demo Mode.
+- Hỗ trợ Live Mode.
+- Có cơ chế kết nối thiết bị thực tế.
+- Có Browser Extension riêng.
+- Có hướng dẫn cài đặt.
+- Có Gemini AI Integration.
+- Có xử lý lỗi.
+- Có kiểm tra quyền.
+- Có tài liệu kỹ thuật.
+- Có báo cáo.
+- Có khả năng mở rộng.
+
+Cung cấp:
+
+- Mã nguồn.
+- File cấu hình.
+- File .env.example.
+- README.
+- Hướng dẫn Firebase.
+- Hướng dẫn Gemini API.
+- Hướng dẫn cài Extension.
+- Hướng dẫn kết nối hai laptop.
+- Danh sách chức năng đã hoàn thành.
+- Danh sách chức năng cần cấu hình.
+- Danh sách chức năng chưa được hỗ trợ.
+- Kết quả kiểm thử thực tế nếu đã thực hiện.
+
+Tuyệt đối không giả lập chức năng quản lý thiết bị rồi trình bày như đã hoạt động thật.
+
+Nếu gặp giới hạn kỹ thuật của môi trường Google AI Studio, hãy giải thích rõ và cung cấp phương án triển khai module tương ứng bên ngoài.
+
+Hãy bắt đầu bằng việc xây dựng giao diện ClassFocus Command Center đẹp mắt, sau đó phát triển từng module theo đúng thứ tự ưu tiên.
+
+Sản phẩm cuối cùng phải thể hiện đúng tinh thần:
+
+# CLASSFOCUS V2.0
+
+## AI-POWERED DIGITAL CLASSROOM CONTROL
+
+**FOCUS BETTER. LEARN SMARTER.**
+
+**GIÁO VIÊN LÀM CHỦ LỚP HỌC – HỌC SINH LÀM CHỦ SỰ TẬP TRUNG.**

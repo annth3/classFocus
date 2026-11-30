@@ -1,0 +1,14 @@
+{
+  "rules": {
+    "presence": {
+      "$schoolId": {
+        "$sessionId": {
+          ".read": "auth != null",
+          "$deviceId": {
+            ".write": "auth != null"
+          }
+        }
+      }
+    }
+  }
+}

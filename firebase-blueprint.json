@@ -1,0 +1,120 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated teacher or student profile in ClassFocus.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "role": { "type": "string", "enum": ["TEACHER", "STUDENT"] },
+        "schoolId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "role", "schoolId", "createdAt"]
+    },
+    "UserPrivate": {
+      "title": "UserPrivate",
+      "description": "Private PII for user account (email).",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "maxLength": 200 }
+      },
+      "required": ["email"]
+    },
+    "ClassroomSessionDoc": {
+      "title": "ClassroomSessionDoc",
+      "description": "Live classroom session synchronized across teacher and student laptops.",
+      "type": "object",
+      "properties": {
+        "code": { "type": "string", "minLength": 6, "maxLength": 6, "pattern": "^[A-Z0-9]{6}$" },
+        "className": { "type": "string", "maxLength": 80 },
+        "subject": { "type": "string", "maxLength": 80 },
+        "topic": { "type": "string", "maxLength": 200 },
+        "teacherUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "teacherName": { "type": "string", "maxLength": 120 },
+        "status": { "type": "string", "enum": ["ACTIVE", "ENDED"] },
+        "admissionLocked": { "type": "boolean" },
+        "mode": { "type": "string", "enum": ["FREE", "RESTRICTED", "FOCUS", "ASSESSMENT"] },
+        "durationMinutes": { "type": "number" },
+        "expectedDevices": { "type": "number" },
+        "allowlist": { "type": "array" },
+        "blocklist": { "type": "array" },
+        "startedAtMs": { "type": "number" },
+        "endsAtMs": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "code",
+        "className",
+        "subject",
+        "topic",
+        "teacherUid",
+        "teacherName",
+        "status",
+        "admissionLocked",
+        "mode",
+        "startedAtMs",
+        "endsAtMs",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SessionParticipantDoc": {
+      "title": "SessionParticipantDoc",
+      "description": "Student laptop joining or participating in a classroom session.",
+      "type": "object",
+      "properties": {
+        "deviceId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "deviceCode": { "type": "string", "maxLength": 64 },
+        "studentName": { "type": "string", "maxLength": 120 },
+        "studentUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "teacherUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "approvalStatus": { "type": "string", "enum": ["PENDING_APPROVAL", "APPROVED", "REJECTED"] },
+        "online": { "type": "boolean" },
+        "extensionConnected": { "type": "boolean" },
+        "policyApplied": { "type": "boolean" },
+        "screenSharing": { "type": "boolean" },
+        "deviceConnectorConnected": { "type": "boolean" },
+        "currentDomain": { "type": "string", "maxLength": 200 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "deviceId",
+        "deviceCode",
+        "studentName",
+        "studentUid",
+        "teacherUid",
+        "approvalStatus",
+        "online",
+        "extensionConnected",
+        "policyApplied",
+        "screenSharing",
+        "deviceConnectorConnected",
+        "currentDomain",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Public profile & non-privileged role for signed-in users."
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/UserPrivate" },
+      "description": "Isolated user PII (email)."
+    },
+    "/sessions/{sessionCode}": {
+      "schema": { "$ref": "#/entities/ClassroomSessionDoc" },
+      "description": "Classroom session document keyed by 6-char session code."
+    },
+    "/sessions/{sessionCode}/participants/{deviceId}": {
+      "schema": { "$ref": "#/entities/SessionParticipantDoc" },
+      "description": "Waiting room & live device presence per session."
+    }
+  }
+}

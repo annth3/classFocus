@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "ClassFocus Student Connect",
+  "version": "2.0.0",
+  "description": "Kết nối trình duyệt học sinh với ClassFocus V2.0 để đồng bộ tên miền đang học và thực thi chính sách truy cập minh bạch trong giờ học.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "declarativeNetRequest",
+    "alarms"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.run.app/*",
+        "http://localhost:3000/*",
+        "http://127.0.0.1:3000/*"
+      ],
+      "js": ["content-bridge.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ClassFocus Student Connect",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html", "blocked.js", "icons/icon128.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

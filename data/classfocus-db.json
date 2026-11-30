@@ -1,0 +1,568 @@
+{
+  "users": [
+    {
+      "id": "teacher-haan",
+      "email": "annth3@fpt.edu.vn",
+      "name": "Nguyễn Thị Hà An",
+      "role": "TEACHER",
+      "schoolId": "fpt-schools-hanam",
+      "provider": "google",
+      "createdAt": 1796026943838,
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "usr-f955299c",
+      "email": "smoke_1796027557367@fpt.edu.vn",
+      "name": "Smoke Teacher",
+      "role": "TEACHER",
+      "schoolId": "fpt-schools-hanam",
+      "passwordHash": "40220d1902973446de9ff95e6bcd424c:3ffdbcbe87a45c472484eefbb037ee27d94b44b74bb5046f8dcb9ced5e1d0c0fb1f49d9ae342cbfbd8210dce57f9de896a020bec026acedfd6d511c649c67f78",
+      "provider": "local",
+      "createdAt": 1796027557506,
+      "updatedAt": 1796027557506
+    },
+    {
+      "id": "usr-dfa999ee",
+      "email": "smoke_1796027566278@fpt.edu.vn",
+      "name": "Smoke Teacher",
+      "role": "TEACHER",
+      "schoolId": "fpt-schools-hanam",
+      "passwordHash": "c94dfcbd724c4e0ec4dae37b520b7bb0:f257692cd480c8c0fde2b3162904ba14fa0d2f92b913cf743a0314c495f7f78e6611bdc840b972397c8bf4b643cba80ed71e2d3b68072ab4a433915999dd3497",
+      "provider": "local",
+      "createdAt": 1796027566509,
+      "updatedAt": 1796027566509
+    },
+    {
+      "id": "usr-f8e1fc84",
+      "email": "smoke_1796027584917@fpt.edu.vn",
+      "name": "Smoke Teacher",
+      "role": "TEACHER",
+      "schoolId": "fpt-schools-hanam",
+      "passwordHash": "96f28aafdfa731b30ad64c52c045c9b4:14c13b60146b48452441c231f2324f47724626ea16cde87532eac6ba5294b0f5c9c0342961c09aa28fac880bfbaff6f7ed9f559c0d9d1f9ce77cff6ea4b0674b",
+      "provider": "local",
+      "createdAt": 1796027585153,
+      "updatedAt": 1796027585153
+    }
+  ],
+  "adminClaimed": false,
+  "classrooms": [
+    {
+      "id": "room-ep102",
+      "name": "Phòng Robotics EP102",
+      "code": "EP102",
+      "schoolId": "fpt-schools-hanam",
+      "assignedTeacherIds": [
+        "teacher-haan"
+      ],
+      "expectedLaptops": 24,
+      "active": true,
+      "createdAt": 1796026943838,
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "room-ep108",
+      "name": "Phòng STEM EP108",
+      "code": "EP108",
+      "schoolId": "fpt-schools-hanam",
+      "assignedTeacherIds": [
+        "teacher-haan"
+      ],
+      "expectedLaptops": 30,
+      "active": true,
+      "createdAt": 1796026943838,
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "room-ep109",
+      "name": "Phòng STEM EP109",
+      "code": "EP109",
+      "schoolId": "fpt-schools-hanam",
+      "assignedTeacherIds": [
+        "teacher-haan"
+      ],
+      "expectedLaptops": 30,
+      "active": true,
+      "createdAt": 1796026943838,
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "room-coding",
+      "name": "Phòng Coding",
+      "code": "CODING-01",
+      "schoolId": "fpt-schools-hanam",
+      "assignedTeacherIds": [
+        "teacher-haan"
+      ],
+      "expectedLaptops": 30,
+      "active": true,
+      "createdAt": 1796026943838,
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "room-11a1",
+      "name": "Lớp 11A1",
+      "code": "11A1",
+      "schoolId": "fpt-schools-hanam",
+      "assignedTeacherIds": [
+        "teacher-haan"
+      ],
+      "expectedLaptops": 30,
+      "active": true,
+      "createdAt": 1796026943838,
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "room-8a1",
+      "name": "Lớp 8A1",
+      "code": "8A1",
+      "schoolId": "fpt-schools-hanam",
+      "assignedTeacherIds": [
+        "teacher-haan"
+      ],
+      "expectedLaptops": 28,
+      "active": true,
+      "createdAt": 1796026943838,
+      "updatedAt": 1796026943838
+    }
+  ],
+  "devices": [],
+  "sessions": [
+    {
+      "id": "sess-a4afdf48",
+      "code": "CFSJXK",
+      "schoolId": "fpt-schools-hanam",
+      "classroomId": "room-custom",
+      "className": "11A1",
+      "subject": "Coding",
+      "topic": "Smoke Test",
+      "goal": "Sử dụng laptop phục vụ thực hành bài học",
+      "teacherId": "usr-f8e1fc84",
+      "teacherName": "Smoke Teacher",
+      "durationMinutes": 45,
+      "expectedDevices": 10,
+      "mode": "RESTRICTED",
+      "policy": {
+        "id": "pol-bf820b",
+        "name": "Chính sách Coding",
+        "mode": "FREE",
+        "allowlist": [
+          "aistudio.google.com",
+          "scratch.mit.edu",
+          "canva.com"
+        ],
+        "blocklist": [
+          "poki.com",
+          "tiktok.com",
+          "facebook.com"
+        ],
+        "authExceptions": [
+          "accounts.google.com",
+          "oauth2.googleapis.com",
+          "login.microsoftonline.com"
+        ],
+        "version": 1,
+        "active": false,
+        "expiresAt": 1796030285173,
+        "updatedAt": 1796027585228
+      },
+      "lessonContext": {
+        "subject": "Coding",
+        "gradeLevel": "11",
+        "topic": "Smoke Test",
+        "goal": "",
+        "tools": [
+          "Google AI Studio",
+          "Scratch",
+          "Canva"
+        ],
+        "plannedActivities": "Thực hành trên laptop theo hướng dẫn giáo viên"
+      },
+      "status": "ENDED",
+      "admissionLocked": true,
+      "broadcasting": false,
+      "startedAt": 1796027585173,
+      "endsAt": 1796030285173,
+      "endedAt": 1796027585228
+    },
+    {
+      "id": "sess-19854471",
+      "code": "CF4BY7",
+      "schoolId": "fpt-schools-hanam",
+      "classroomId": "room-custom",
+      "className": "11A1",
+      "subject": "Coding",
+      "topic": "Smoke Test",
+      "goal": "Sử dụng laptop phục vụ thực hành bài học",
+      "teacherId": "usr-dfa999ee",
+      "teacherName": "Smoke Teacher",
+      "durationMinutes": 45,
+      "expectedDevices": 10,
+      "mode": "RESTRICTED",
+      "policy": {
+        "id": "pol-0ec6cd",
+        "name": "Chính sách Coding",
+        "mode": "RESTRICTED",
+        "allowlist": [
+          "aistudio.google.com",
+          "scratch.mit.edu",
+          "canva.com"
+        ],
+        "blocklist": [
+          "poki.com",
+          "tiktok.com",
+          "facebook.com"
+        ],
+        "authExceptions": [
+          "accounts.google.com",
+          "oauth2.googleapis.com",
+          "login.microsoftonline.com"
+        ],
+        "version": 1,
+        "active": true,
+        "expiresAt": 1796030266526,
+        "updatedAt": 1796027566526
+      },
+      "lessonContext": {
+        "subject": "Coding",
+        "gradeLevel": "11",
+        "topic": "Smoke Test",
+        "goal": "",
+        "tools": [
+          "Google AI Studio",
+          "Scratch",
+          "Canva"
+        ],
+        "plannedActivities": "Thực hành trên laptop theo hướng dẫn giáo viên"
+      },
+      "status": "ACTIVE",
+      "admissionLocked": false,
+      "broadcasting": false,
+      "startedAt": 1796027566526,
+      "endsAt": 1796030266526
+    },
+    {
+      "id": "sess-7bd0f44a",
+      "code": "CFBDBS",
+      "schoolId": "fpt-schools-hanam",
+      "classroomId": "room-custom",
+      "className": "11A1",
+      "subject": "Coding",
+      "topic": "Smoke Test",
+      "goal": "Sử dụng laptop phục vụ thực hành bài học",
+      "teacherId": "usr-f955299c",
+      "teacherName": "Smoke Teacher",
+      "durationMinutes": 45,
+      "expectedDevices": 30,
+      "mode": "RESTRICTED",
+      "policy": {
+        "id": "pol-c31388",
+        "name": "Chính sách Coding",
+        "mode": "RESTRICTED",
+        "allowlist": [
+          "aistudio.google.com",
+          "scratch.mit.edu",
+          "canva.com"
+        ],
+        "blocklist": [
+          "poki.com",
+          "tiktok.com",
+          "facebook.com"
+        ],
+        "authExceptions": [
+          "accounts.google.com",
+          "oauth2.googleapis.com",
+          "login.microsoftonline.com"
+        ],
+        "version": 1,
+        "active": true,
+        "expiresAt": 1796030257515,
+        "updatedAt": 1796027557515
+      },
+      "lessonContext": {
+        "subject": "Coding",
+        "gradeLevel": "11",
+        "topic": "Smoke Test",
+        "goal": "",
+        "tools": [
+          "Google AI Studio",
+          "Scratch",
+          "Canva"
+        ],
+        "plannedActivities": "Thực hành trên laptop theo hướng dẫn giáo viên"
+      },
+      "status": "ACTIVE",
+      "admissionLocked": false,
+      "broadcasting": false,
+      "startedAt": 1796027557515,
+      "endsAt": 1796030257515
+    }
+  ],
+  "liveDevices": {
+    "dev-78c46b36": {
+      "deviceId": "dev-78c46b36",
+      "deviceCode": "LT-0FFD",
+      "studentName": "Hoc Sinh Test",
+      "sessionId": "sess-19854471",
+      "sessionCode": "CF4BY7",
+      "approvalStatus": "PENDING_APPROVAL",
+      "status": "Online",
+      "online": false,
+      "joinedSession": true,
+      "lastSeen": 1796027566534,
+      "currentDomain": "classfocus.local",
+      "websiteCategory": "Education",
+      "aiRecommendation": "Recommended Allow",
+      "browser": "Chrome",
+      "policyVersion": 1,
+      "policyAcknowledged": false,
+      "policyApplied": false,
+      "locked": false,
+      "screenSharing": false,
+      "receivingBroadcast": false,
+      "extensionConnected": false,
+      "deviceConnectorConnected": false,
+      "capabilities": {
+        "screenView": "Permission Required",
+        "screenLock": "Not Configured",
+        "screenUnlock": "Not Configured",
+        "teacherBroadcast": "Available",
+        "remoteAssistance": "Not Configured",
+        "browserControl": "Permission Required",
+        "sendMessage": "Available"
+      }
+    },
+    "dev-72c7d070": {
+      "deviceId": "dev-72c7d070",
+      "deviceCode": "LT-TEST1",
+      "studentName": "Hoc Sinh Test",
+      "sessionId": "sess-a4afdf48",
+      "sessionCode": "CFSJXK",
+      "approvalStatus": "APPROVED",
+      "status": "Offline",
+      "online": false,
+      "joinedSession": true,
+      "lastSeen": 1796027585205,
+      "currentDomain": "classfocus.local",
+      "websiteCategory": "Education",
+      "aiRecommendation": "Recommended Allow",
+      "browser": "Chrome",
+      "policyVersion": 1,
+      "policyAcknowledged": true,
+      "policyApplied": false,
+      "locked": false,
+      "screenSharing": false,
+      "receivingBroadcast": false,
+      "extensionConnected": true,
+      "deviceConnectorConnected": false,
+      "capabilities": {
+        "screenView": "Permission Required",
+        "screenLock": "Not Configured",
+        "screenUnlock": "Not Configured",
+        "teacherBroadcast": "Available",
+        "remoteAssistance": "Not Configured",
+        "browserControl": "Available",
+        "sendMessage": "Available"
+      }
+    }
+  },
+  "websiteEvents": [],
+  "accessRequests": [],
+  "commands": [],
+  "notifications": [],
+  "reports": [
+    {
+      "id": "rep-bc44eee6",
+      "sessionId": "sess-a4afdf48",
+      "className": "11A1",
+      "subject": "Coding",
+      "topic": "Smoke Test",
+      "teacherName": "Smoke Teacher",
+      "durationMinutes": 1,
+      "startedAt": 1796027585173,
+      "endedAt": 1796027585228,
+      "totalDevices": 1,
+      "connectedDevices": 0,
+      "disconnectedDevices": 1,
+      "totalCommands": 0,
+      "executedCommands": 0,
+      "failedCommands": 0,
+      "blockedAttempts": 0,
+      "accessRequestsTotal": 0,
+      "accessRequestsApproved": 0,
+      "topDomains": [],
+      "teacherNotes": "",
+      "createdAt": 1796027585228
+    }
+  ],
+  "impactMeasurements": [],
+  "auditLogs": [
+    {
+      "id": "audit-a50e8c93",
+      "actorId": "usr-f8e1fc84",
+      "actorName": "Smoke Teacher",
+      "actorRole": "TEACHER",
+      "action": "SESSION_END",
+      "target": "CFSJXK",
+      "details": "Kết thúc phiên học và tạo báo cáo rep-bc44eee6",
+      "timestamp": 1796027585229
+    },
+    {
+      "id": "audit-7838695e",
+      "actorId": "usr-f8e1fc84",
+      "actorName": "Smoke Teacher",
+      "actorRole": "TEACHER",
+      "action": "ADMISSION_LOCK",
+      "target": "CFSJXK",
+      "details": "Khóa tiếp nhận thành viên mới",
+      "timestamp": 1796027585215
+    },
+    {
+      "id": "audit-1d079799",
+      "actorId": "usr-f8e1fc84",
+      "actorName": "Smoke Teacher",
+      "actorRole": "TEACHER",
+      "action": "WAITING_APPROVE",
+      "target": "Hoc Sinh Test (LT-TEST1)",
+      "details": "Chấp nhận vào phiên CFSJXK",
+      "timestamp": 1796027585189
+    },
+    {
+      "id": "audit-7ba24c7f",
+      "actorId": "usr-f8e1fc84",
+      "actorName": "Smoke Teacher",
+      "actorRole": "TEACHER",
+      "action": "SESSION_CREATE",
+      "target": "CFSJXK",
+      "details": "Tạo phiên học 11A1 – Smoke Test",
+      "timestamp": 1796027585174
+    },
+    {
+      "id": "audit-94623465",
+      "actorId": "usr-dfa999ee",
+      "actorName": "Smoke Teacher",
+      "actorRole": "TEACHER",
+      "action": "SESSION_CREATE",
+      "target": "CF4BY7",
+      "details": "Tạo phiên học 11A1 – Smoke Test",
+      "timestamp": 1796027566526
+    },
+    {
+      "id": "audit-60ca47c8",
+      "actorId": "usr-f955299c",
+      "actorName": "Smoke Teacher",
+      "actorRole": "TEACHER",
+      "action": "SESSION_CREATE",
+      "target": "CFBDBS",
+      "details": "Tạo phiên học 11A1 – Smoke Test",
+      "timestamp": 1796027557517
+    }
+  ],
+  "testResults": [
+    {
+      "id": "tc-01",
+      "testCase": "Đăng nhập & Phân quyền (Teacher / Student / Admin)",
+      "expectedResult": "Người dùng chỉ truy cập đúng chức năng theo vai trò, không tự nâng quyền Admin.",
+      "actualResult": "",
+      "status": "Not Tested",
+      "notes": "",
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "tc-02",
+      "testCase": "Tạo phòng học & Đăng ký thiết bị",
+      "expectedResult": "Tạo phòng học thành công, gán mã laptop và lưu cấu hình.",
+      "actualResult": "",
+      "status": "Not Tested",
+      "notes": "",
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "tc-03",
+      "testCase": "Tạo phiên học & Sinh mã QR",
+      "expectedResult": "Sinh mã phiên 6 ký tự, QR Code và liên kết tham gia hợp lệ.",
+      "actualResult": "",
+      "status": "Not Tested",
+      "notes": "",
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "tc-04",
+      "testCase": "Kết nối Chrome Extension Student Connect",
+      "expectedResult": "Extension trên Laptop 2 kết nối phiên học, trạng thái chuyển Online.",
+      "actualResult": "",
+      "status": "Not Tested",
+      "notes": "",
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "tc-05",
+      "testCase": "Đồng bộ tên miền thời gian thực",
+      "expectedResult": "Khi học sinh mở scratch.mit.edu, Dashboard hiển thị đúng tên miền.",
+      "actualResult": "",
+      "status": "Not Tested",
+      "notes": "",
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "tc-06",
+      "testCase": "Thực thi Allowlist / Blocklist / Focus Mode",
+      "expectedResult": "Extension chặn trang ngoài danh sách và hiển thị trang thông báo thân thiện.",
+      "actualResult": "",
+      "status": "Not Tested",
+      "notes": "",
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "tc-07",
+      "testCase": "Mở website đồng loạt & Gửi thông báo",
+      "expectedResult": "Laptop học sinh mở URL hợp lệ và nhận thông báo với xác nhận Executed.",
+      "actualResult": "",
+      "status": "Not Tested",
+      "notes": "",
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "tc-08",
+      "testCase": "Yêu cầu truy cập website từ học sinh",
+      "expectedResult": "Học sinh gửi lý do, giáo viên phê duyệt hoặc từ chối theo thời gian thực.",
+      "actualResult": "",
+      "status": "Not Tested",
+      "notes": "",
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "tc-09",
+      "testCase": "AI phân loại website & tạo chính sách (Gemini)",
+      "expectedResult": "Gemini phân tích theo ngữ cảnh bài học và trả về JSON có cấu trúc.",
+      "actualResult": "",
+      "status": "Not Tested",
+      "notes": "",
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "tc-10",
+      "testCase": "Chia sẻ màn hình WebRTC giữa 2 laptop",
+      "expectedResult": "Học sinh chia sẻ màn hình qua Screen Capture API, giáo viên xem trực tiếp.",
+      "actualResult": "",
+      "status": "Not Tested",
+      "notes": "",
+      "updatedAt": 1796026943838
+    },
+    {
+      "id": "tc-11",
+      "testCase": "Kết thúc phiên học & Khôi phục trạng thái",
+      "expectedResult": "Extension gỡ bỏ toàn bộ quy tắc tạm thời, dừng thu thập và tạo báo cáo.",
+      "actualResult": "",
+      "status": "Not Tested",
+      "notes": "",
+      "updatedAt": 1796026943838
+    }
+  ],
+  "connector": {
+    "toolName": "None",
+    "version": "Chưa cấu hình",
+    "endpointUrl": "",
+    "status": "Not Configured",
+    "notes": "Veyon hoặc Local Device Connector chạy trong mạng nội bộ nhà trường. Chỉ kích hoạt khóa màn hình OS khi đã kết nối chính thức."
+  }
+}

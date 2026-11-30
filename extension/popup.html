@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ClassFocus Student Connect</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="brand">
+          <img src="icons/icon48.png" alt="ClassFocus" class="logo" />
+          <div>
+            <h1>ClassFocus</h1>
+            <p class="subtitle">Student Connect V2.0</p>
+          </div>
+        </div>
+        <span id="statusBadge" class="status-text">Chưa kết nối</span>
+      </header>
+
+      <section id="connectView" class="card">
+        <h2>Tham gia phiên học</h2>
+        <label>
+          Địa chỉ máy chủ ClassFocus
+          <input id="serverUrlInput" type="url" placeholder="https://..." required />
+        </label>
+        <label>
+          Mã phiên học (6 ký tự)
+          <input id="sessionCodeInput" type="text" maxlength="6" placeholder="VD: CF8A26" required />
+        </label>
+        <label>
+          Mã laptop / Tên thiết bị
+          <input id="deviceCodeInput" type="text" placeholder="VD: LAPTOP-01" required />
+        </label>
+        <label>
+          Họ tên học sinh
+          <input id="studentNameInput" type="text" placeholder="VD: Nguyễn Minh Anh" />
+        </label>
+        <p id="connectError" class="error hidden"></p>
+        <button id="connectBtn" class="btn-primary">Kết nối phiên học</button>
+      </section>
+
+      <section id="connectedView" class="hidden">
+        <div class="card">
+          <div class="info-row"><span>Phiên học:</span><strong id="infoSessionCode">—</strong></div>
+          <div class="info-row"><span>Thiết bị:</span><strong id="infoDevice">—</strong></div>
+          <div class="info-row"><span>Giáo viên:</span><strong id="infoTeacher">—</strong></div>
+          <div class="info-row"><span>Chế độ:</span><strong id="infoMode">—</strong></div>
+          <div class="info-row"><span>Trang hiện tại:</span><strong id="infoDomain">—</strong></div>
+        </div>
+
+        <div class="card">
+          <h3>Yêu cầu mở website</h3>
+          <input id="reqDomainInput" type="text" placeholder="Tên miền (vd: youtube.com)" />
+          <input id="reqReasonInput" type="text" placeholder="Lý do học tập..." />
+          <button id="reqAccessBtn" class="btn-secondary">Gửi yêu cầu cho giáo viên</button>
+          <p id="reqFeedback" class="feedback hidden"></p>
+        </div>
+
+        <div class="card">
+          <h3>Thông báo từ giáo viên</h3>
+          <ul id="notifList" class="notif-list">
+            <li class="muted">Chưa có thông báo mới.</li>
+          </ul>
+        </div>
+
+        <div class="actions-row">
+          <button id="syncBtn" class="btn-outline">Đồng bộ ngay</button>
+          <button id="disconnectBtn" class="btn-danger">Ngắt kết nối</button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        Chỉ đồng bộ tên miền trong giờ học. Không đọc mật khẩu, tin nhắn hay biểu mẫu.
+      </footer>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

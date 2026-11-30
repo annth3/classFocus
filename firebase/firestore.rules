@@ -1,0 +1,99 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function userDoc() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+
+    function hasRole(role) {
+      return isSignedIn() && userDoc().role == role;
+    }
+
+    function sameSchool(schoolId) {
+      return isSignedIn() && userDoc().schoolId == schoolId;
+    }
+
+    // Users: prevent self-escalation to ADMIN
+    match /users/{userId} {
+      allow read: if isSignedIn() && (request.auth.uid == userId || hasRole('ADMIN'));
+      allow create: if isSignedIn()
+        && request.auth.uid == userId
+        && request.resource.data.role in ['TEACHER', 'STUDENT'];
+      allow update: if isSignedIn() && (
+        hasRole('ADMIN') ||
+        (request.auth.uid == userId && request.resource.data.role == resource.data.role)
+      );
+      allow delete: if hasRole('ADMIN');
+    }
+
+    match /schools/{schoolId} {
+      allow read: if sameSchool(schoolId);
+      allow write: if hasRole('ADMIN') && sameSchool(schoolId);
+    }
+
+    match /classrooms/{classroomId} {
+      allow read: if sameSchool(resource.data.schoolId);
+      allow create, update: if (hasRole('TEACHER') || hasRole('ADMIN'))
+        && sameSchool(request.resource.data.schoolId);
+      allow delete: if hasRole('ADMIN') && sameSchool(resource.data.schoolId);
+    }
+
+    match /devices/{deviceId} {
+      allow read: if sameSchool(resource.data.schoolId);
+      allow write: if (hasRole('TEACHER') || hasRole('ADMIN'))
+        && sameSchool(request.resource.data.schoolId);
+    }
+
+    match /sessions/{sessionId} {
+      allow read: if isSignedIn() && sameSchool(resource.data.schoolId);
+      allow create, update: if (hasRole('TEACHER') || hasRole('ADMIN'))
+        && sameSchool(request.resource.data.schoolId);
+      allow delete: if hasRole('ADMIN');
+    }
+
+    match /websiteEvents/{eventId} {
+      allow read: if (hasRole('TEACHER') || hasRole('ADMIN'))
+        && sameSchool(resource.data.schoolId);
+      allow create: if isSignedIn()
+        && sameSchool(request.resource.data.schoolId)
+        && request.resource.data.keys().hasOnly([
+          'sessionId', 'schoolId', 'deviceId', 'domain', 'category', 'status', 'timestamp'
+        ]);
+    }
+
+    match /accessRequests/{requestId} {
+      allow read: if isSignedIn() && sameSchool(resource.data.schoolId);
+      allow create: if isSignedIn() && sameSchool(request.resource.data.schoolId);
+      allow update: if (hasRole('TEACHER') || hasRole('ADMIN'))
+        && sameSchool(resource.data.schoolId);
+    }
+
+    match /deviceCommands/{cmdId} {
+      allow read: if isSignedIn() && sameSchool(resource.data.schoolId);
+      allow create: if (hasRole('TEACHER') || hasRole('ADMIN'))
+        && sameSchool(request.resource.data.schoolId)
+        && request.resource.data.teacherId == request.auth.uid;
+      allow update: if isSignedIn() && sameSchool(resource.data.schoolId);
+    }
+
+    match /sessionReports/{reportId} {
+      allow read, write: if (hasRole('TEACHER') || hasRole('ADMIN'))
+        && sameSchool(resource.data.schoolId);
+    }
+
+    match /impactMeasurements/{itemId} {
+      allow read, write: if (hasRole('TEACHER') || hasRole('ADMIN'))
+        && sameSchool(resource.data.schoolId);
+    }
+
+    match /auditLogs/{logId} {
+      allow read: if hasRole('ADMIN') && sameSchool(resource.data.schoolId);
+      allow create: if isSignedIn() && sameSchool(request.resource.data.schoolId);
+      allow update, delete: if false;
+    }
+  }
+}

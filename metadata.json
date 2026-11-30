@@ -1,0 +1,6 @@
+{
+  "name": "ClassFocus V2.0",
+  "description": "ClassFocus V2.0 – Giải pháp ứng dụng trí tuệ nhân tạo trong quản lý thiết bị và kiểm soát truy cập tại lớp học số (STEM & Công nghệ – FPT Schools Hà Nam).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
